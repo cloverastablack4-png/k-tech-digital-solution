@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
+import JsonLd from '@/components/JsonLd';
+import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import CoursesGrid from '@/components/CoursesGrid';
 import TrainingEnquiry from '@/components/TrainingEnquiry';
@@ -26,8 +28,25 @@ const STEPS = [
 export default async function TrainingsPage() {
   const [institutes, courses, groups, settings] = await Promise.all([getInstitutes(), getCourses(), getGroups(), getSettings()]);
   const facts = { schedule: settings.schedule, internship: settings.internship, format: settings.format, where: settings.where };
+  const SCHEMA = [
+    webPage('CollectionPage', '/trainings', 'AI, Marketing & Web Courses in Lahore', 'Practical courses with a one-month internship in Lahore.'),
+    breadcrumb([{ name: 'Home', path: '/' }, { name: 'Trainings', path: '/trainings' }]),
+    {
+      '@context': 'https://schema.org', '@type': 'ItemList', name: 'K-Tech courses',
+      itemListElement: courses.map((c, i) => ({
+        '@type': 'ListItem', position: i + 1,
+        item: {
+          '@type': 'Course', name: c.name, description: c.text, url: abs('/trainings'),
+          provider: { '@type': 'Organization', name: 'K-Tech Digital Solution', sameAs: SITE },
+          ...(c.duration ? { timeRequired: c.duration } : {}),
+          hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'onsite', location: { '@type': 'Place', name: 'Lahore, Pakistan' } },
+        },
+      })),
+    },
+  ];
   return (
     <>
+      <JsonLd data={SCHEMA} />
       <Header />
       <section className="hero3 tr" role="img" aria-label="Network of partner institutes and campuses in Lahore">
         <div className="w">

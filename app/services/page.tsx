@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
+import JsonLd from '@/components/JsonLd';
+import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import ServiceEnquiry from '@/components/ServiceEnquiry';
 import { ServiceCard, Head, Section, FinalCta } from '@/components/Ui';
@@ -24,8 +26,20 @@ export default async function ServicesPage() {
   const LISTS = await getServices();
   const wa = waLink(await getSettings());
 
+  const SCHEMA = [
+    webPage('CollectionPage', '/services', 'AI, POS, ERP & Web Development Services', 'Custom AI agents, chatbots, automation, POS, ERP, CRM, web development, SEO and ads.'),
+    breadcrumb([{ name: 'Home', path: '/' }, { name: 'Services', path: '/services' }]),
+    {
+      '@context': 'https://schema.org', '@type': 'ItemList', name: 'K-Tech services',
+      itemListElement: (['ai', 'development', 'growth'] as const).flatMap((k) => LISTS[k]).map((it, i) => ({
+        '@type': 'ListItem', position: i + 1,
+        item: { '@type': 'Service', name: it.name, description: it.text, provider: { '@id': ORG_ID }, areaServed: { '@type': 'Country', name: 'Pakistan' }, url: abs('/services') },
+      })),
+    },
+  ];
   return (
     <>
+      <JsonLd data={SCHEMA} />
       <Header />
       <section className="hero3" role="img" aria-label="Developer reviewing AI, POS, ERP and CRM dashboards">
         <div className="w">

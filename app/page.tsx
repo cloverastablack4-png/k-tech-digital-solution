@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
+import JsonLd from '@/components/JsonLd';
+import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import { getInstitutes } from '@/lib/data';
 import { Icon, Card, Head, Section, FinalCta, InstituteGrid, CollegeBand } from '@/components/Ui';
@@ -32,8 +34,10 @@ export const revalidate = 60;
 
 export default async function Home() {
   const institutes = await getInstitutes();
+  const SCHEMA = [webPage('WebPage', '/', 'K-Tech Digital Solution | AI, Software & Training in Lahore', 'AI agents, software and practical skills training in Lahore, Pakistan.')];
   return (
     <>
+      <JsonLd data={SCHEMA} />
       <Header />
 
       <section className="hero2" role="img" aria-label="K-Tech team working together">

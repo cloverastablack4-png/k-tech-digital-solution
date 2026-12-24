@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
+import JsonLd from '@/components/JsonLd';
+import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import CollabEnquiry from '@/components/CollabEnquiry';
 import { Head, Section, Icon, CollegeBand } from '@/components/Ui';
@@ -32,8 +34,10 @@ const STEPS = [
 
 export default async function CollaborationsPage() {
   const partners = await getPartners();
+  const SCHEMA = [webPage('WebPage', '/collaborations', 'Collaborations & College Partnerships', 'Partner organizations and the College Skill Partnership programme.'), breadcrumb([{ name: 'Home', path: '/' }, { name: 'Collaborations', path: '/collaborations' }])];
   return (
     <>
+      <JsonLd data={SCHEMA} />
       <Header />
       <section className="hero3 co" role="img" aria-label="Two business partners shaking hands">
         <div className="w">

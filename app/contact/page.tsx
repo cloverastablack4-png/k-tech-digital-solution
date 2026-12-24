@@ -1,4 +1,6 @@
 import Header from '@/components/Header';
+import JsonLd from '@/components/JsonLd';
+import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import ContactEnquiry from '@/components/ContactEnquiry';
 import { getSettings, waLink, telLink, mapLink } from '@/lib/data';
@@ -10,8 +12,10 @@ export default async function ContactPage() {
   const WHATSAPP = waLink(s);
   const ADDRESS = s.address;
   const MAP = mapLink(s);
+  const SCHEMA = [webPage('ContactPage', '/contact', 'Contact K-Tech Digital Solution', 'Phone, WhatsApp, address and enquiry form.'), breadcrumb([{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact' }])];
   return (
     <>
+      <JsonLd data={SCHEMA} />
       <Header />
       <section className="hero3 ab cx" role="img" aria-label="Phone, headset and laptop showing a map pin">
         <div className="w">

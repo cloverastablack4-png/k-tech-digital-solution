@@ -14,7 +14,7 @@ export default function HeaderNav({ wa = WHATSAPP }: { wa?: string }) {
     <nav aria-label="Main">
       <div className="w nb">
         <Link href="/" className="lg" onClick={() => setOpen(false)}>
-          <Image src="/logo-96.png" alt="" width={34} height={34} priority style={{ borderRadius: '50%' }} />
+          <Image src="/logo-96.png" alt="K-Tech Digital Solution logo" width={34} height={34} priority style={{ borderRadius: '50%' }} />
           K-Tech
         </Link>
         <button id="mt" aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen((v) => !v)}>

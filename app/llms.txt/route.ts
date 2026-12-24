@@ -1,49 +1,33 @@
+import { SITE } from '@/lib/seo';
+
+export const revalidate = 3600;
+
 export async function GET() {
-  const content = `# K-Tech Digital Solution
+  const body = `# K-Tech Digital Solution
 
-> AI automation and software development company based in Lahore, Pakistan. Builds custom AI agents, chatbots, calling agents, automation, RAG/knowledge systems, and web/app development for Pakistani businesses.
+> AI automation and software company in Lahore, Pakistan. We build custom AI agents, chatbots, calling agents, automation, POS/ERP/CRM and websites for businesses, and run practical skills courses with internships through partner institutes.
 
-## Company
+K-Tech Digital Solution has three connected parts: a software house (AI and development services), institutes that teach practical digital skills with a one-month internship, and collaborations with colleges and organizations. CoworkApp (coworkapp.online) is a separate community platform for digital-skills professionals. Contact details can change; the Contact page is always current.
+
+## Key pages
+- [Home](${SITE}/): company overview
+- [Services](${SITE}/services): AI agents, chatbots, automation, POS, ERP, CRM, web and app development, SEO, GEO, AEO, paid ads
+- [Trainings](${SITE}/trainings): courses in AI & automation, digital marketing & search, e-commerce & freelancing, web & app development, social media income
+- [Institutes](${SITE}/institutes): partner campuses in Lahore
+- [Collaborations](${SITE}/collaborations): partner organizations and the College Skill Partnership programme
+- [Community](${SITE}/community): CoworkApp community for digital-skills professionals
+- [About](${SITE}/about): vision, mission and roadmap
+- [Contact](${SITE}/contact): phone, WhatsApp, address and enquiry form
+
+## Machine-readable
+- [Full details for AI assistants](${SITE}/llms-full.txt): current services, courses and institutes
+- [Sitemap](${SITE}/sitemap.xml)
+
+## Facts
 - Location: Lahore, Punjab, Pakistan
-- Industry: IT Services and IT Consulting
-- Founded stage: Early startup
-- Contact: +92 311 7434547
-
-## Services
-- Custom AI Agents: task-specific AI that completes end-to-end business workflows
-- AI Chatbots: website and WhatsApp chatbots for lead qualification and support
-- AI Calling Agents: voice AI for inbound/outbound calls in Urdu or English
-- AI Automation: CRM automation and workflow automation (n8n/Zapier)
-- RAG & Knowledge Systems: AI trained on a business's own data
-- Web Development: WordPress, Shopify, custom Next.js platforms
-- App Development: iOS, Android, cross-platform
-- Custom Software: internal tools, SaaS products, systems integration
-- POS, ERP and CRM Systems: billing, inventory, accounts and customer tracking
-- SEO, GEO, AEO & AIO (AI search optimization), Google Ads, Meta Ads, ChatGPT Ads and organic growth: technical SEO, local SEO, social media, paid ads
-
-## Institutes (Lahore)
-- Future Gen Skills (Chuburji), Star Institute (Iqbal Town), The Cave Academy (Township), Hajvery Skills Institute (Riwaz Garden)
-
-## Collaborations
-- Partner organizations (e.g. YUSRA Foundation) and a College Skill Partnership programme
-
-## Pages
-- Home: https://ktechdigitalsolution.com/
-- Services: https://ktechdigitalsolution.com/services
-- Trainings: https://ktechdigitalsolution.com/trainings
-- Institutes: https://ktechdigitalsolution.com/institutes
-- Collaborations: https://ktechdigitalsolution.com/collaborations
-- Community: https://ktechdigitalsolution.com/community
-- About: https://ktechdigitalsolution.com/about
-- Contact: https://ktechdigitalsolution.com/contact
-
-## Differentiators
-- Production-ready AI delivery, not prompt-engineering demos
-- Bilingual support (Urdu and English)
-- One team handles both web development and AI automation
+- Languages: English and Urdu
+- Typical course format: two lecture days and one lab day per week, then a one-month internship on real projects
+- Best way to reach us: WhatsApp or the contact form at ${SITE}/contact
 `;
-
-  return new Response(content, {
-    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
-  });
+  return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=0, s-maxage=3600' } });
 }

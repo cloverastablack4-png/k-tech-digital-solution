@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
+import JsonLd from '@/components/JsonLd';
+import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import { Card, Head, Section } from '@/components/Ui';
 
@@ -36,8 +38,10 @@ const CHAT = [
 ] as const;
 
 export default function CommunityPage() {
+  const SCHEMA = [webPage('WebPage', '/community', 'CoworkApp Community for Digital Skills', 'CoworkApp is a community platform for digital-skills professionals.'), breadcrumb([{ name: 'Home', path: '/' }, { name: 'Community', path: '/community' }])];
   return (
     <>
+      <JsonLd data={SCHEMA} />
       <Header />
       <section className="hero3 cm" role="img" aria-label="CoworkApp community chat preview">
         <div className="w">

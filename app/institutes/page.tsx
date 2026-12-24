@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
+import JsonLd from '@/components/JsonLd';
+import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import { Head, Section, FinalCta, Icon } from '@/components/Ui';
 import InstituteCards from '@/components/InstituteCards';
@@ -33,8 +35,24 @@ const OFFER = [
 
 export default async function InstitutesPage() {
   const [institutes, groups] = await Promise.all([getInstitutes(), getGroups()]);
+  const SCHEMA = [
+    webPage('CollectionPage', '/institutes', 'Our Institutes in Lahore', 'Partner institutes in Lahore offering AI, marketing, e-commerce and web courses.'),
+    breadcrumb([{ name: 'Home', path: '/' }, { name: 'Institutes', path: '/institutes' }]),
+    {
+      '@context': 'https://schema.org', '@type': 'ItemList', name: 'K-Tech partner institutes in Lahore',
+      itemListElement: institutes.map((x, i) => ({
+        '@type': 'ListItem', position: i + 1,
+        item: {
+          '@type': 'EducationalOrganization', name: x.name, url: abs('/institutes'),
+          address: { '@type': 'PostalAddress', ...(x.address ? { streetAddress: x.address } : {}), addressLocality: 'Lahore', addressCountry: 'PK' },
+          ...(x.logo ? { logo: x.logo.startsWith('http') ? x.logo : abs(x.logo) } : {}),
+        },
+      })),
+    },
+  ];
   return (
     <>
+      <JsonLd data={SCHEMA} />
       <Header />
       <section className="hero3 in" role="img" aria-label="Network of partner institutes and campuses in Lahore">
         <div className="w">

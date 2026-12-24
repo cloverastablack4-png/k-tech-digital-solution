@@ -1,13 +1,12 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from 'next';
+import { SITE, ROUTES } from '@/lib/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = 'https://ktechdigitalsolution.com';
-  const routes = ['', '/services', '/trainings', '/institutes', '/community', '/collaborations', '/about', '/contact'];
-
-  return routes.map((route) => ({
-    url: `${base}${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: route === '' ? 1 : 0.8,
+  const now = new Date();
+  return ROUTES.map((r) => ({
+    url: `${SITE}${r.path}`,
+    lastModified: now,
+    changeFrequency: r.freq,
+    priority: r.priority,
   }));
 }
