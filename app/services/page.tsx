@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
+import FaqSection from '@/components/Faq';
+import { SERVICES_FAQS } from '@/lib/faqs';
 import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import ServiceEnquiry from '@/components/ServiceEnquiry';
@@ -80,6 +82,8 @@ export default async function ServicesPage() {
           <ServiceEnquiry />
         </div>
       </section>
+
+      <FaqSection faqs={SERVICES_FAQS} />
 
       <FinalCta title="Not Sure Which Service Fits?" text="Book a free AI audit call and we will map your business and recommend a starting point." />
       <Footer />

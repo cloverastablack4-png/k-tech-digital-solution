@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
+import FaqSection from '@/components/Faq';
+import { HOME_FAQS } from '@/lib/faqs';
 import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import { getInstitutes } from '@/lib/data';
@@ -145,6 +147,8 @@ export default async function Home() {
           <p>Each engagement will appear here with the problem, the system we built and the measurable result.</p>
         </div>
       </Section>
+
+      <FaqSection faqs={HOME_FAQS} />
 
       <FinalCta title="Ready to Transform Your Business?" text="Whether you need AI for your business, a place to learn, or a partnership, start with a conversation." />
       <Footer />

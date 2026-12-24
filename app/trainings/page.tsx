@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
+import FaqSection from '@/components/Faq';
+import { TRAININGS_FAQS } from '@/lib/faqs';
 import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import CoursesGrid from '@/components/CoursesGrid';
@@ -101,6 +103,7 @@ export default async function TrainingsPage() {
           <TrainingEnquiry groups={groups.map((g) => g.name)} courses={courses.map((c) => ({ name: c.name, group: c.group }))} wa={waLink(settings)} />
         </div>
       </section>
+      <FaqSection faqs={TRAININGS_FAQS} />
       <Footer />
     </>
   );

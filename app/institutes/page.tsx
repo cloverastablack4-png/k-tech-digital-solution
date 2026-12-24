@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
+import FaqSection from '@/components/Faq';
+import { INSTITUTES_FAQS } from '@/lib/faqs';
 import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
 import { Head, Section, FinalCta, Icon } from '@/components/Ui';
@@ -100,6 +102,8 @@ export default async function InstitutesPage() {
           <Link className="btn b1" href="/trainings#courses">Explore Courses</Link>
         </div>
       </Section>
+
+      <FaqSection faqs={INSTITUTES_FAQS} />
 
       <FinalCta title="Want to Join an Institute?" text="Tell us your domain and location and we will walk you through admission." label="Apply Now" href="/trainings#apply" />
       <Footer />
