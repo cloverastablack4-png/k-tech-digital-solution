@@ -13,6 +13,10 @@ export const ROUTES = [
   { path: '/community', name: 'Community', priority: 0.6, freq: 'monthly' },
   { path: '/about', name: 'About', priority: 0.6, freq: 'monthly' },
   { path: '/contact', name: 'Contact', priority: 0.7, freq: 'monthly' },
+  { path: '/ai-automation-course-lahore', name: 'AI Automation Course in Lahore', priority: 0.8, freq: 'monthly' },
+  { path: '/ai-automation-services-lahore', name: 'AI Automation Services in Lahore', priority: 0.8, freq: 'monthly' },
+  { path: '/chatbot-development-pakistan', name: 'Chatbot Development in Pakistan', priority: 0.8, freq: 'monthly' },
+  { path: '/erp-pos-software-pakistan', name: 'ERP and POS Software in Pakistan', priority: 0.8, freq: 'monthly' },
 ] as const;
 
 export const abs = (path: string) => `${SITE}${path}`;

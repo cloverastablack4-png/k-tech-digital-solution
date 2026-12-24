@@ -13,6 +13,10 @@ K-Tech Digital Solution has three connected parts: a software house (AI and deve
 - [Home](${SITE}/): company overview
 - [Services](${SITE}/services): AI agents, chatbots, automation, POS, ERP, CRM, web and app development, SEO, GEO, AEO, paid ads
 - [Trainings](${SITE}/trainings): courses in AI & automation, digital marketing & search, e-commerce & freelancing, web & app development, social media income
+- [AI automation course in Lahore](${SITE}/ai-automation-course-lahore)
+- [AI automation services in Lahore](${SITE}/ai-automation-services-lahore)
+- [Chatbot development in Pakistan](${SITE}/chatbot-development-pakistan)
+- [ERP, POS and CRM software in Pakistan](${SITE}/erp-pos-software-pakistan)
 - [Institutes](${SITE}/institutes): partner campuses in Lahore
 - [Collaborations](${SITE}/collaborations): partner organizations and the College Skill Partnership programme
 - [Community](${SITE}/community): CoworkApp community for digital-skills professionals

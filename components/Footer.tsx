@@ -19,10 +19,11 @@ export function FooterView({ s }: { s: Settings }) {
           </div>
           <div>
             <h4>Services</h4>
-            <Link href="/services">AI Agents</Link>
-            <Link href="/services">AI Automation</Link>
-            <Link href="/services">POS, ERP &amp; CRM</Link>
+            <Link href="/chatbot-development-pakistan">AI Chatbots</Link>
+            <Link href="/ai-automation-services-lahore">AI Automation</Link>
+            <Link href="/erp-pos-software-pakistan">POS, ERP &amp; CRM</Link>
             <Link href="/services">Web Development</Link>
+            <Link href="/ai-automation-course-lahore">AI Automation Course</Link>
           </div>
           <div>
             <h4>Contact</h4>
