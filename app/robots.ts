@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { SITE } from '@/lib/seo';
 
 const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Bytespider', 'Amazonbot', 'meta-externalagent', 'DuckAssistBot'];
-const PRIVATE = ['/admin', '/login', '/api/'];
+const PRIVATE = ['/admin', '/login', '/portal', '/api/'];
 
 export default function robots(): MetadataRoute.Robots {
   return {
