@@ -30,6 +30,7 @@ export function FooterView({ s }: { s: Settings }) {
             <a href={telLink(s)}>Phone: {s.phone}</a>
             {s.email ? <a href={`mailto:${s.email}`}>{s.email}</a> : null}
             <span>{s.city_line}</span>
+            <a href="/portal" rel="nofollow">Staff Login</a>
           </div>
         </div>
         <div className="cp">© 2026 K-Tech Digital Solution. All rights reserved.</div>
