@@ -60,7 +60,7 @@ const SCHEMA = {
       knowsAbout: ['AI automation', 'AI agents', 'Chatbots', 'Web development', 'POS and ERP software', 'SEO', 'Digital marketing training'],
       contactPoint: {
         '@type': 'ContactPoint',
-        telephone: '+92-311-7434547',
+        telephone: '+92-314-5943481',
         contactType: 'customer service',
         areaServed: 'PK',
         availableLanguage: ['English', 'Urdu'],
@@ -73,7 +73,7 @@ const SCHEMA = {
       url: SITE,
       image: `${SITE}/logo.png`,
       logo: `${SITE}/logo.png`,
-      telephone: '+92-311-7434547',
+      telephone: '+92-314-5943481',
       address: ADDRESS,
       areaServed: [{ '@type': 'City', name: 'Lahore' }, { '@type': 'Country', name: 'Pakistan' }],
       parentOrganization: { '@id': ORG_ID },

@@ -12,7 +12,7 @@ export type Settings = {
   schedule: string; internship: string; format: string; where: string;
 };
 export const DEFAULT_SETTINGS: Settings = {
-  phone: '+92 311 7434547',
+  phone: '+92 314 5943481',
   whatsapp: '923117434547',
   whatsapp_text: "Hi, I'm interested in a free AI audit call.",
   email: '',

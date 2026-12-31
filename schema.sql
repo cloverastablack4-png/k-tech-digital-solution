@@ -123,7 +123,7 @@ end if; end $$;
 
 insert into public.site_settings (key, value)
 select k, to_jsonb(v) from (values
- ('phone','+92 311 7434547'),('whatsapp','923117434547'),('whatsapp_text','Hi, I''m interested in a free AI audit call.'),
+ ('phone','+92 314 5943481'),('whatsapp','923117434547'),('whatsapp_text','Hi, I''m interested in a free AI audit call.'),
  ('email',''),('address','164K, K Block, Johar Town, Lahore'),('city_line','Lahore, Punjab, Pakistan'),
  ('map_query','164K, K Block, Johar Town, Lahore Pakistan'),('reply_note','We usually reply the same working day.'),
  ('schedule','3 days a week: two lecture days and one lab day'),('internship','Yes, 1 month on real projects after the classes'),
