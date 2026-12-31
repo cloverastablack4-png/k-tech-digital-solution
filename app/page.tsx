@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import HeroPreload from '@/components/HeroPreload';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
@@ -41,6 +42,8 @@ export default async function Home() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+
+      <HeroPreload name="hero" />
 
       <section className="hero2" role="img" aria-label="K-Tech team working together">
         <div className="w">

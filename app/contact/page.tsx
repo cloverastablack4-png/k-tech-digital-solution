@@ -1,4 +1,5 @@
 import Header from '@/components/Header';
+import HeroPreload from '@/components/HeroPreload';
 import JsonLd from '@/components/JsonLd';
 import { SITE, ORG_ID, abs, breadcrumb, webPage } from '@/lib/seo';
 import Footer from '@/components/Footer';
@@ -17,6 +18,7 @@ export default async function ContactPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <HeroPreload name="contact-hero" />
       <section className="hero3 ab cx" role="img" aria-label="Phone, headset and laptop showing a map pin">
         <div className="w">
           <div className="hin">

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import HeroPreload from '@/components/HeroPreload';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
@@ -50,6 +51,7 @@ export default async function TrainingsPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <HeroPreload name="trainings-hero" />
       <section className="hero3 tr" role="img" aria-label="Network of partner institutes and campuses in Lahore">
         <div className="w">
           <div className="hin">

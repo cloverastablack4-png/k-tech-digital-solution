@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import HeroPreload from '@/components/HeroPreload';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
@@ -39,6 +40,7 @@ export default async function CollaborationsPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <HeroPreload name="collab-hero" />
       <section className="hero3 co" role="img" aria-label="Two business partners shaking hands">
         <div className="w">
           <div className="hin">

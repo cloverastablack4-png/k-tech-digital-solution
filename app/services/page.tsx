@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import HeroPreload from '@/components/HeroPreload';
 import Header from '@/components/Header';
 import JsonLd from '@/components/JsonLd';
 import FaqSection from '@/components/Faq';
@@ -43,6 +44,7 @@ export default async function ServicesPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <HeroPreload name="services-hero" />
       <section className="hero3" role="img" aria-label="Developer reviewing AI, POS, ERP and CRM dashboards">
         <div className="w">
           <div className="hin">
