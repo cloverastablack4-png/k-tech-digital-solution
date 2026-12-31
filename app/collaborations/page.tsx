@@ -40,8 +40,9 @@ export default async function CollaborationsPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <main id="main">
       <HeroPreload name="collab-hero" />
-      <section className="hero3 co" role="img" aria-label="Two business partners shaking hands">
+      <section className="hero3 co">
         <div className="w">
           <div className="hin">
             <div className="ey">COLLABORATIONS</div>
@@ -96,6 +97,7 @@ export default async function CollaborationsPage() {
           <p style={{ marginTop: 22, textAlign: 'center' }}><Link className="lnk" href="/institutes">See our institutes →</Link></p>
         </div>
       </section>
+      </main>
       <Footer />
     </>
   );

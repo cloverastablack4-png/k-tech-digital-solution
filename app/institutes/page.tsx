@@ -57,8 +57,9 @@ export default async function InstitutesPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <main id="main">
       <HeroPreload name="institutes-hero" />
-      <section className="hero3 in" role="img" aria-label="Network of partner institutes and campuses in Lahore">
+      <section className="hero3 in">
         <div className="w">
           <div className="hin">
             <div className="ey">INSTITUTES</div>
@@ -108,6 +109,7 @@ export default async function InstitutesPage() {
       <FaqSection faqs={INSTITUTES_FAQS} />
 
       <FinalCta title="Want to Join an Institute?" text="Tell us your domain and location and we will walk you through admission." label="Apply Now" href="/trainings#apply" />
+      </main>
       <Footer />
     </>
   );

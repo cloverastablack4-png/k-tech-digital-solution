@@ -42,10 +42,11 @@ export default async function Home() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <main id="main">
 
       <HeroPreload name="hero" />
 
-      <section className="hero2" role="img" aria-label="K-Tech team working together">
+      <section className="hero2">
         <div className="w">
           <div className="hin">
             <div className="ey">LAHORE, PAKISTAN</div>
@@ -154,6 +155,7 @@ export default async function Home() {
       <FaqSection faqs={HOME_FAQS} />
 
       <FinalCta title="Ready to Transform Your Business?" text="Whether you need AI for your business, a place to learn, or a partnership, start with a conversation." />
+      </main>
       <Footer />
     </>
   );

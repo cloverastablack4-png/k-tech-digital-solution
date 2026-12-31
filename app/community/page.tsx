@@ -43,7 +43,8 @@ export default function CommunityPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
-      <section className="hero3 cm" role="img" aria-label="CoworkApp community chat preview">
+      <main id="main">
+      <section className="hero3 cm">
         <div className="w">
           <div className="cmg">
             <div className="hin">
@@ -105,6 +106,7 @@ export default function CommunityPage() {
         </p>
         <span className="nt">CoworkApp is a separate platform built by K-Tech, not a K-Tech service.</span>
       </Section>
+      </main>
       <Footer />
     </>
   );

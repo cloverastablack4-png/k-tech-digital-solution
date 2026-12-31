@@ -44,8 +44,9 @@ export default async function ServicesPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <main id="main">
       <HeroPreload name="services-hero" />
-      <section className="hero3" role="img" aria-label="Developer reviewing AI, POS, ERP and CRM dashboards">
+      <section className="hero3">
         <div className="w">
           <div className="hin">
             <div className="ey">SERVICES</div>
@@ -88,6 +89,7 @@ export default async function ServicesPage() {
       <FaqSection faqs={SERVICES_FAQS} />
 
       <FinalCta title="Not Sure Which Service Fits?" text="Book a free AI audit call and we will map your business and recommend a starting point." />
+      </main>
       <Footer />
     </>
   );

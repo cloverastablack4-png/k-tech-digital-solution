@@ -18,8 +18,9 @@ export default async function ContactPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <main id="main">
       <HeroPreload name="contact-hero" />
-      <section className="hero3 ab cx" role="img" aria-label="Phone, headset and laptop showing a map pin">
+      <section className="hero3 ab cx">
         <div className="w">
           <div className="hin">
             <h1>Tell us what you <span>need.</span></h1>
@@ -55,6 +56,7 @@ export default async function ContactPage() {
           </div>
         </div>
       </section>
+      </main>
       <Footer />
     </>
   );

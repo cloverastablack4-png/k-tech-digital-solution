@@ -51,8 +51,9 @@ export default async function TrainingsPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <main id="main">
       <HeroPreload name="trainings-hero" />
-      <section className="hero3 tr" role="img" aria-label="Network of partner institutes and campuses in Lahore">
+      <section className="hero3 tr">
         <div className="w">
           <div className="hin">
             <div className="ey">TRAININGS</div>
@@ -106,6 +107,7 @@ export default async function TrainingsPage() {
         </div>
       </section>
       <FaqSection faqs={TRAININGS_FAQS} />
+      </main>
       <Footer />
     </>
   );

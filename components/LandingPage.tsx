@@ -34,6 +34,7 @@ export default async function LandingPage({ l, courses = [] }: { l: Landing; cou
     <>
       <JsonLd data={schema} />
       <Header />
+      <main id="main">
       <section className={heroCls}>
         <div className="w">
           <div className="hin">
@@ -93,6 +94,7 @@ export default async function LandingPage({ l, courses = [] }: { l: Landing; cou
 
       <FaqSection faqs={l.faqs} />
       <FinalCta title={l.finalTitle} text={l.finalText} />
+      </main>
       <Footer />
     </>
   );

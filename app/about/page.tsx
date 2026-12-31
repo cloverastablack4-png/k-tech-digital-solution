@@ -40,8 +40,9 @@ export default async function AboutPage() {
     <>
       <JsonLd data={SCHEMA} />
       <Header />
+      <main id="main">
       <HeroPreload name="about-hero" />
-      <section className="hero3 ab" role="img" aria-label="Modern workspace with a laptop and books">
+      <section className="hero3 ab">
         <div className="w">
           <div className="hin">
             <h1>Building the future of <span>digital solutions.</span></h1>
@@ -119,6 +120,7 @@ export default async function AboutPage() {
       </Section>
 
       <FinalCta title="Work With Us" text="Talk to the team about your business, a course or a partnership." />
+      </main>
       <Footer />
     </>
   );
